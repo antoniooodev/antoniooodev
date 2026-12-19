@@ -209,7 +209,7 @@
     {
       "suit": "h",
       "rank": "8",
-      "hidden": true
+      "hidden": false
     },
     {
       "suit": "d",
@@ -217,7 +217,7 @@
       "hidden": false
     }
   ],
-  "isFinished": false,
+  "isFinished": true,
   "history": [
     {
       "action": "New Game",
@@ -254,6 +254,115 @@
           ]
         }
       ]
+    },
+    {
+      "action": "Stand",
+      "actor": "antoniooodev",
+      "cardsInPlay": [
+        {
+          "owner": "Dealer",
+          "cards": [
+            {
+              "suit": "h",
+              "rank": "8",
+              "hidden": false
+            },
+            {
+              "suit": "d",
+              "rank": "J",
+              "hidden": false
+            }
+          ]
+        },
+        {
+          "owner": "Player",
+          "cards": [
+            {
+              "suit": "h",
+              "rank": "6",
+              "hidden": false
+            },
+            {
+              "suit": "s",
+              "rank": "K",
+              "hidden": false
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "step": "Dealer: Reveal Hole Card",
+          "cardsInPlay": [
+            {
+              "owner": "Dealer",
+              "cards": [
+                {
+                  "suit": "h",
+                  "rank": "8",
+                  "hidden": false
+                },
+                {
+                  "suit": "d",
+                  "rank": "J",
+                  "hidden": false
+                }
+              ]
+            },
+            {
+              "owner": "Player",
+              "cards": [
+                {
+                  "suit": "h",
+                  "rank": "6",
+                  "hidden": false
+                },
+                {
+                  "suit": "s",
+                  "rank": "K",
+                  "hidden": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Dealer won: Is closer to 21",
+          "cardsInPlay": [
+            {
+              "owner": "Dealer",
+              "cards": [
+                {
+                  "suit": "h",
+                  "rank": "8",
+                  "hidden": false
+                },
+                {
+                  "suit": "d",
+                  "rank": "J",
+                  "hidden": false
+                }
+              ]
+            },
+            {
+              "owner": "Player",
+              "cards": [
+                {
+                  "suit": "h",
+                  "rank": "6",
+                  "hidden": false
+                },
+                {
+                  "suit": "s",
+                  "rank": "K",
+                  "hidden": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "winner": "Dealer"
 }
